@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Clima | OpenWeather</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../statics/styles.css">
+  <script defer src="../js/clima.js"></script>
+</head>
+<body>
+  <div class="container fade-in">
+    <div class="header">
+      <h1>Clima</h1>
+      <p>Ingresa una ciudad para ver temperatura, humedad y descripción.</p>
+    </div>
+
+    <div class="card">
+      <div class="input-row">
+        <input id="ciudad" type="text" placeholder="Ej: Asunción">
+        <button class="btn" id="btnBuscar">Buscar clima</button>
+      </div>
+      <div id="resultado" class="result"></div>
+    </div>
+
+    <div class="nav">
+      <a class="btn secondary" href="index.html">Inicio</a>
+    </div>
+  </div>
+</body>
+</html>
